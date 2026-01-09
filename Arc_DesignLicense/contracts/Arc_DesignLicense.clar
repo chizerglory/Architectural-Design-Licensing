@@ -104,7 +104,6 @@
         active: bool
     }
 )
-
 ;; Design Reviews and Ratings
 (define-map design-reviews
     { design-id: uint, reviewer: principal }
