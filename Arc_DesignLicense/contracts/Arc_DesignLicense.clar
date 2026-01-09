@@ -249,7 +249,6 @@
         )
     )
 )
-
 ;; Submit architectural design
 (define-public (submit-design
     (design-name (string-ascii 200))
