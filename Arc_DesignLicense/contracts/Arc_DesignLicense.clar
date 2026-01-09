@@ -58,7 +58,6 @@
         exclusive: bool
     }
 )
-
 ;; License Types and Terms
 (define-map licenses
     uint
