@@ -38,7 +38,6 @@
         registration-time: uint
     }
 )
-
 ;; Architectural Designs
 (define-map designs
     uint
