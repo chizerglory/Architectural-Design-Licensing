@@ -213,7 +213,6 @@
 )
 
 ;; Public functions
-
 ;; Register as an architect
 (define-public (register-architect 
     (name (string-ascii 100))
