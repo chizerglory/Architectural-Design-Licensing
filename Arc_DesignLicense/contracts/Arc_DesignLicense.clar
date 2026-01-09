@@ -500,7 +500,6 @@
         )
     )
 )
-
 ;; Renew license
 (define-public (renew-license (license-id uint) (additional-duration uint))
     (match (map-get? licenses license-id)
