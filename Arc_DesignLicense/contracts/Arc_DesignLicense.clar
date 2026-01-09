@@ -344,7 +344,6 @@
         err-not-found
     )
 )
-
 ;; Purchase license
 (define-public (purchase-license
     (design-id uint)
