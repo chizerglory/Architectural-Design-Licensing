@@ -313,7 +313,6 @@
         )
     )
 )
-
 ;; Add collaborator with revenue share
 (define-public (add-collaborator (design-id uint) (collaborator principal) (share-percentage uint))
     (match (map-get? designs design-id)
