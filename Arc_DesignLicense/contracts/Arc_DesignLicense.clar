@@ -527,7 +527,6 @@
         err-not-found
     )
 )
-
 ;; Deactivate design
 (define-public (deactivate-design (design-id uint))
     (match (map-get? designs design-id)
