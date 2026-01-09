@@ -420,7 +420,6 @@
         err-not-found
     )
 )
-
 ;; Record design usage
 (define-public (record-usage
     (license-id uint)
