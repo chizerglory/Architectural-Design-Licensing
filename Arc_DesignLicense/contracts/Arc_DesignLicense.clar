@@ -541,7 +541,6 @@
         err-not-found
     )
 )
-
 ;; Revoke license (architect only, with valid reason)
 (define-public (revoke-license (license-id uint) (reason (string-ascii 200)))
     (match (map-get? licenses license-id)
